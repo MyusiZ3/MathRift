@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: e1f19517957663844b5c9fbdfe6edda3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1476679383301361815
+    second: Logo Mathrift@4x_0
+  - first:
+      213: 689973257574794392
+    second: Logo Mathrift@4x_1
+  - first:
+      213: 1821196383151241401
+    second: Logo Mathrift@4x_2
+  - first:
+      213: -5625469584975102010
+    second: Logo Mathrift@4x_3
+  - first:
+      213: -86231264407423354
+    second: Logo Mathrift@4x_4
+  - first:
+      213: 6380885706932879626
+    second: Logo Mathrift@4x_5
+  - first:
+      213: 3292559208265427618
+    second: Logo Mathrift@4x_6
+  - first:
+      213: 4054440013240692733
+    second: Logo Mathrift@4x_7
+  - first:
+      213: -7509530180515225850
+    second: Logo Mathrift@4x_8
+  - first:
+      213: 2095240782067093232
+    second: Logo Mathrift@4x_9
+  - first:
+      213: 7905836757477558540
+    second: Logo Mathrift@4x_10
+  - first:
+      213: -7889663915395484666
+    second: Logo Mathrift@4x_11
+  - first:
+      213: -8069208112302801905
+    second: Logo Mathrift@4x_12
+  - first:
+      213: 843247079708956748
+    second: Logo Mathrift@4x_13
+  - first:
+      213: 7095611168520135847
+    second: Logo Mathrift@4x_14
+  - first:
+      213: 1681192592262541200
+    second: Logo Mathrift@4x_15
+  - first:
+      213: 2648317563964295474
+    second: Logo Mathrift@4x_16
+  - first:
+      213: -8165490248605933395
+    second: Logo Mathrift@4x_17
+  - first:
+      213: -9135088803663471117
+    second: Logo Mathrift@4x_18
+  - first:
+      213: 1686670204149374494
+    second: Logo Mathrift@4x_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_0
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 379
+        width: 160
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fed27bce7c18be0800000000000000
+      internalID: -1476679383301361815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_1
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 379
+        width: 276
+        height: 375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894c34aa507439900800000000000000
+      internalID: 689973257574794392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_2
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 379
+        width: 310
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8b4fb1670364910800000000000000
+      internalID: 1821196383151241401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_3
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 662
+        width: 85
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf7bcca7315ee1b0800000000000000
+      internalID: -5625469584975102010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_4
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 379
+        width: 177
+        height: 375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68676743f15adcef0800000000000000
+      internalID: -86231264407423354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_5
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 379
+        width: 160
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a010a1a3eb57d8850800000000000000
+      internalID: 6380885706932879626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 379
+        width: 409
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa2a9ab72581bd20800000000000000
+      internalID: 3292559208265427618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_7
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 379
+        width: 277
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff6750f5b3444830800000000000000
+      internalID: 4054440013240692733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_8
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 379
+        width: 76
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f9058861ac8c790800000000000000
+      internalID: -7509530180515225850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_9
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 261
+        width: 2000
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe4506e36ac31d10800000000000000
+      internalID: 2095240782067093232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_10
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 0
+        width: 114
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c090dadd4ac27bd60800000000000000
+      internalID: 7905836757477558540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_11
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 41
+        width: 30
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60472ad5878428290800000000000000
+      internalID: -7889663915395484666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_12
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 41
+        width: 114
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cbd7f69f9640090800000000000000
+      internalID: -8069208112302801905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_13
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 41
+        width: 65
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4810f350c0d3bb00800000000000000
+      internalID: 843247079708956748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_14
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 41
+        width: 72
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4efeb73cca87260800000000000000
+      internalID: 7095611168520135847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_15
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 41
+        width: 114
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fa3dc51cbc45710800000000000000
+      internalID: 1681192592262541200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_16
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 41
+        width: 72
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23905840bc6b0c420800000000000000
+      internalID: 2648317563964295474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_17
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 41
+        width: 170
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da06deaa1e95eae80800000000000000
+      internalID: -8165490248605933395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_18
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 41
+        width: 114
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd9df10225a93180800000000000000
+      internalID: -9135088803663471117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo Mathrift@4x_19
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 41
+        width: 72
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e1f834d91486710800000000000000
+      internalID: 1686670204149374494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Logo Mathrift@4x_0: -1476679383301361815
+      Logo Mathrift@4x_1: 689973257574794392
+      Logo Mathrift@4x_10: 7905836757477558540
+      Logo Mathrift@4x_11: -7889663915395484666
+      Logo Mathrift@4x_12: -8069208112302801905
+      Logo Mathrift@4x_13: 843247079708956748
+      Logo Mathrift@4x_14: 7095611168520135847
+      Logo Mathrift@4x_15: 1681192592262541200
+      Logo Mathrift@4x_16: 2648317563964295474
+      Logo Mathrift@4x_17: -8165490248605933395
+      Logo Mathrift@4x_18: -9135088803663471117
+      Logo Mathrift@4x_19: 1686670204149374494
+      Logo Mathrift@4x_2: 1821196383151241401
+      Logo Mathrift@4x_3: -5625469584975102010
+      Logo Mathrift@4x_4: -86231264407423354
+      Logo Mathrift@4x_5: 6380885706932879626
+      Logo Mathrift@4x_6: 3292559208265427618
+      Logo Mathrift@4x_7: 4054440013240692733
+      Logo Mathrift@4x_8: -7509530180515225850
+      Logo Mathrift@4x_9: 2095240782067093232
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
