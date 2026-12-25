@@ -1,0 +1,205 @@
+# Unity generated data, local IDE state, caches, and build output
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Bb]urstCache/
+/[Uu]nityCache/
+/.vs/
+/.vscode/
+/.idea/
+/.gradle/
+/export/
+/Exports/
+/dist/
+/out/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+*.pdb
+*.pdb.meta
+.DS_Store
+Thumbs.db
+sysinfo.txt
+crashlytics-build.properties
+
+# Installed vendor SDKs and plugins: restore locally, not in a public repo.
+/Assets/Firebase/
+/Assets/Firebase.meta
+/Assets/Plugins/
+/Assets/Plugins.meta
+/Assets/ExternalDependencyManager/
+/Assets/ExternalDependencyManager.meta
+/Assets/Editor\ Default\ Resources/
+/Assets/Editor\ Default\ Resources.meta
+/Assets/LeanTween/
+/Assets/LeanTween.meta
+/Assets/TextMesh\ Pro/
+/Assets/TextMesh\ Pro.meta
+
+# Third-party packs and raw media with unverified public redistribution rights.
+/Assets/2D\ Pixel/
+/Assets/2D\ Pixel.meta
+/Assets/2D\ Platformer/
+/Assets/2D\ Platformer.meta
+/Assets/512/
+/Assets/512.meta
+/Assets/Font/
+/Assets/Font.meta
+/Assets/GUI\ PRO\ Kit\ -\ Simple\ Casual/
+/Assets/GUI\ PRO\ Kit\ -\ Simple\ Casual.meta
+/Assets/Layer\ Lab/
+/Assets/Layer\ Lab.meta
+/Assets/Pixel\ Adventure\ 1/
+/Assets/Pixel\ Adventure\ 1.meta
+/Assets/Playniax/
+/Assets/Playniax.meta
+/Assets/Tilemap\ Terrain/
+/Assets/Tilemap\ Terrain.meta
+/Assets/3\ UI/Background/
+/Assets/3\ UI/Background.meta
+/Assets/3\ UI/Bird/
+/Assets/3\ UI/Bird.meta
+/Assets/3\ UI/Flag/
+/Assets/3\ UI/Flag.meta
+/Assets/3\ UI/Icon_ItemIcons/
+/Assets/3\ UI/Icon_ItemIcons.meta
+/Assets/3\ UI/Icon_PictoIcons/
+/Assets/3\ UI/Icon_PictoIcons.meta
+/Assets/3\ UI/Imyusi.JPG
+/Assets/3\ UI/Imyusi.JPG.meta
+/Assets/3\ UI/MC\ kumis.png
+/Assets/3\ UI/MC\ kumis.png.meta
+/Assets/3\ UI/Splah1\ @4x.png
+/Assets/3\ UI/Splah1\ @4x.png.meta
+/Assets/3\ UI/Splah2@4x.png
+/Assets/3\ UI/Splah2@4x.png.meta
+/Assets/3\ UI/Tak\ berjudul203_20210922210048.png
+/Assets/3\ UI/Tak\ berjudul203_20210922210048.png.meta
+/Assets/1\ Scenes/bgm1.mp3
+/Assets/1\ Scenes/bgm1.mp3.meta
+/Assets/1\ Scenes/Checkpoin1.wav
+/Assets/1\ Scenes/Checkpoin1.wav.meta
+
+# Local application/API configuration and credentials (including Unity .meta).
+.env
+.env.*
+*.env
+*.env.*
+*.env.meta
+.env.meta
+google-services*.json
+google-services*.json.meta
+GoogleService-Info*.plist
+GoogleService-Info*.plist.meta
+service-account*.json
+service-account*.json.meta
+serviceAccount*.json
+serviceAccount*.json.meta
+service_account*.json
+service_account*.json.meta
+firebase-config.*
+firebase_config.*
+firebaseConfig.*
+supabase-config.*
+supabase_config.*
+supabaseConfig.*
+api-config.*
+api_config.*
+apiConfig.*
+credentials*.json
+credentials*.json.meta
+secrets*.json
+secrets*.json.meta
+*.secret
+*.secret.meta
+*.keystore
+*.keystore.meta
+*.jks
+*.jks.meta
+*.key
+*.key.meta
+*.pem
+*.pem.meta
+*.p8
+*.p8.meta
+*.pfx
+*.pfx.meta
+*.p12
+*.p12.meta
+*.cer
+*.cer.meta
+*.crt
+*.crt.meta
+*.mobileprovision
+*.mobileprovision.meta
+*.provisionprofile
+*.provisionprofile.meta
+*.entitlements.local
+*.entitlements.local.meta
+local.properties
+local.properties.meta
+gradle.properties
+gradle.properties.meta
+.npmrc
+.netrc
+/Assets/StreamingAssets.meta
+/Assets/Resources/BillingMode.json
+/Assets/Resources/BillingMode.json.meta
+/Assets/Resources.meta
+/ProjectSettings/UnityConnectSettings.asset
+
+# Binaries and packaged builds: keep outside Git; no Git LFS.
+*.unitypackage
+*.unitypackage.meta
+*.apk
+*.apk.meta
+*.aab
+*.aab.meta
+*.ipa
+*.ipa.meta
+*.app
+*.app.meta
+*.exe
+*.exe.meta
+*.dll
+*.dll.meta
+*.so
+*.so.meta
+*.dylib
+*.dylib.meta
+*.bundle
+*.bundle.meta
+*.a
+*.a.meta
+*.aar
+*.aar.meta
+*.srcaar
+*.srcaar.meta
+*.zip
+*.zip.meta
+*.7z
+*.7z.meta
+*.rar
+*.rar.meta
+*.tar
+*.tar.meta
+*.gz
+*.gz.meta
+
+# Git ignore rules cannot match file size. Add exact paths (and .meta) for any
+# new asset >= 50 MiB before committing; do not use Git LFS.
